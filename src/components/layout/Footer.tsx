@@ -14,7 +14,7 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-[var(--border)] bg-[var(--surf)] px-6 py-12 text-sm md:px-12 lg:px-24 xl:px-36">
-      <div className="mx-auto grid max-w-7xl gap-8 sm:grid-cols-3">
+      <div className="mx-auto grid max-w-5xl gap-8 sm:grid-cols-3">
         <div>
           <p className="font-display text-lg">PullStickers</p>
           <p className="mt-3 text-[var(--text-sec)]">{t.footer.tagline}</p>
@@ -35,7 +35,7 @@ export default function Footer() {
           </nav>
         ))}
       </div>
-      <p className="mx-auto mt-8 max-w-7xl text-[var(--text-sec)]">© {new Date().getFullYear()} PullStickers</p>
+      <p className="mx-auto mt-8 max-w-5xl text-[var(--text-sec)]">© {new Date().getFullYear()} PullStickers</p>
     </footer>
   );
 }
