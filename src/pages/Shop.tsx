@@ -3,8 +3,7 @@ import { useMemo, useState } from "react";
 
 
 
-import { useLanguage } from "../hooks/useLanguage";
-import { translations } from "../i18n/traduicteur";
+
 import { products } from "../data/product";
 import ProductFilters from "../types/ProductFilter";
 import ProductGrid from "../types/ProductGrid";
@@ -15,8 +14,6 @@ export default function Shop() {
     "all" | "digital" | "physical"
   >("all");
 
-  const { language } = useLanguage();
-  const t = translations[language];
 
   const filteredProducts = useMemo(() => {
     return products.filter((product) => {
