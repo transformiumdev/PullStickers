@@ -1,23 +1,17 @@
 
 import { Link } from "react-router";
 
-import { useLanguage } from "../../hooks/useLanguage";
-import { translations } from "../../i18n/traduicteur";
-
 interface NavProps {
   onNavigate?: () => void;
 }
 
 export default function Nav({ onNavigate }: NavProps) {
-  const { language } = useLanguage();
-  const t = translations[language];
-
   const navList = [
-    { nav: t.home, path: "/#hero" },
-    { nav: t.categories, path: "/#cat" },
-    { nav: t.stickers, path: "/shop" },
-    { nav: t.about, path: "/#abo" },
-    { nav: t.contact, path: "/#cont" },
+    { nav: "Home", path: "/#hero" },
+    { nav: "Categories", path: "/#cat" },
+    { nav: "Shop", path: "/shop" },
+    { nav: "About", path: "/#abo" },
+    { nav: "Contact", path: "/#cont" },
   ];
 
   return (

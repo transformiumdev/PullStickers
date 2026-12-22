@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router";
 
 import Home from "../pages/Home";
-import Shop from "../pages/Shop";
+
 
 
 export default function AppRoutes() {
@@ -9,7 +9,7 @@ export default function AppRoutes() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/shop" element={<Shop />} />
+        <Route path="/shop" element={""} />
       </Routes>
     </BrowserRouter>
   );

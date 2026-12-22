@@ -4,17 +4,11 @@ import { ArrowRight } from "iconsax-react";
 
 import CategoryGrid from "../shared/CategoryGrid";
 
-import { useLanguage } from "../../hooks/useLanguage";
-import { translations } from "../../i18n/traduicteur";
-
 export default function Categories() {
-  const { language } = useLanguage();
-  const t = translations[language];
-
   return (
     <section
       id="cat"
-     className="w-full scroll-mt-24 px-6 py-24 md:px-12 md:py-28 lg:px-24 xl:px-36"
+      className="w-full scroll-mt-24 px-6 py-24 md:px-12 md:py-28 lg:px-24 xl:px-36"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-12">
 
@@ -26,19 +20,13 @@ export default function Categories() {
           </span>
 
           <h2 className="mt-4 text-3xl font-semibold leading-tight text-[var(--text)] sm:text-4xl lg:text-[2.7rem]">
-            {t.categoriesSection.title}
+            Discover our sticker collections
           </h2>
 
           <p className="mt-4 text-sm leading-6 text-[var(--text-sec)]">
-            {t.categoriesSection.description}
-          </p>
-
-          <p className="mt-3 text-sm leading-6 text-[var(--text-sec)]">
-            At PullStickers, we believe that small details can
-            make a big difference. That's why we bring together
-            sticker collections inspired by technology,
-            programming, electronics and creativity. Each
-            collection has its own identity and style.
+            Discover a world of stickers inspired by technology,
+            programming, electronics and creativity. Each collection
+            has its own identity and style.
           </p>
 
           <p className="mt-3 text-sm leading-6 text-[var(--text-sec)]">

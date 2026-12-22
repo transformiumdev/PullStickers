@@ -1,14 +1,11 @@
-import { useLanguage } from "../../hooks/useLanguage";
-import { translations } from "../../i18n/traduicteur";
+
 import { ArrowRight, Category } from "iconsax-react";
 
 
 import imgHero from "../../assets/images/photo-hero-ensemble.png"
 
 export default function HeroSection() {
-  const { language } = useLanguage();
-  const t = translations[language];
-
+  
   return (
     <section
       id="hero"
