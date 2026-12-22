@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 
+import logo from "../../assets/logos/pullstickers-logo-violet.png";
 import { whatsappUrl } from "../../config/contact";
 import { usePreferences } from "../../hooks/usePreferences";
 
@@ -16,7 +17,7 @@ export default function Footer() {
     <footer className="border-t border-[var(--border)] bg-[var(--surf)] px-6 py-12 text-sm md:px-12 lg:px-24 xl:px-36">
       <div className="mx-auto grid max-w-5xl gap-8 sm:grid-cols-3">
         <div>
-          <p className="font-display text-lg">PullStickers</p>
+          <img src={logo} alt="PullStickers" width={1446} height={709} loading="lazy" className="h-20 w-auto" />
           <p className="mt-3 text-[var(--text-sec)]">{t.footer.tagline}</p>
           <a href={whatsappUrl(t.ui.helloMessage)} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-semibold text-[var(--accent)]">
             {t.ui.whatsapp}

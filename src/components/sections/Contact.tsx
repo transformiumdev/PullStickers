@@ -1,5 +1,6 @@
 import { Send2 } from "iconsax-react";
 
+import mockup from "../../assets/images/pullstickers-hero-ensemble.png";
 import { whatsappUrl } from "../../config/contact";
 import { usePreferences } from "../../hooks/usePreferences";
 
@@ -23,6 +24,7 @@ export default function Contact() {
             {t.ui.whatsapp}
           </a>
           <p className="mt-4 text-sm text-[var(--text-sec)]">+243 849 676 676</p>
+          <img src={mockup} alt={t.contact.imageAlt} width={1383} height={802} loading="lazy" className="mt-10 h-auto w-full" />
         </div>
 
         <div className="rounded-[2rem] border border-[var(--border)] bg-[var(--card)] p-7 shadow-lg sm:p-9">

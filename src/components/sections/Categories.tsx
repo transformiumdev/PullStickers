@@ -1,3 +1,4 @@
+import icon from "../../assets/icons/pullstickers-icone-violet.svg";
 import CategoryGrid from "../shared/CategoryGrid";
 import { usePreferences } from "../../hooks/usePreferences";
 
@@ -8,6 +9,7 @@ export default function Categories() {
     <section id="cat" className="w-full scroll-mt-20 px-6 py-24 sm:px-10 md:py-32">
       <div className="mx-auto max-w-5xl">
         <div className="mx-auto max-w-2xl text-center">
+          <img src={icon} alt="" loading="lazy" className="mx-auto mb-5 h-20 w-20" />
           <span className="inline-flex rounded-full border border-[var(--border)] bg-[var(--surf)] px-4 py-2 text-xs font-semibold text-[var(--accent)]">
             {t.collections.badge}
           </span>

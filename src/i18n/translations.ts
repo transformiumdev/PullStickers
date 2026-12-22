@@ -45,6 +45,7 @@ const fr = {
   },
   contact: {
     title: "Parlons de vos stickers",
+    imageAlt: "Stickers PullStickers sur un ordinateur, une tablette, un téléphone et une gourde",
     intro: "Une question, une idée de design ou une envie de commander ? Écrivez-nous directement sur WhatsApp.",
     details: "Dites-nous quelle collection vous intéresse, combien de stickers vous souhaitez et où vous vous trouvez. Nous vous répondons avec le prix et les conditions de livraison.",
     stepsTitle: "Comment commander",
@@ -127,6 +128,7 @@ const en: Translation = {
   },
   contact: {
     title: "Let's talk stickers",
+    imageAlt: "PullStickers stickers on a laptop, a tablet, a phone and a bottle",
     intro: "A question, a design idea or ready to order? Message us directly on WhatsApp.",
     details: "Tell us which collection interests you, how many stickers you want and where you are. We will reply with the price and delivery terms.",
     stepsTitle: "How to order",
