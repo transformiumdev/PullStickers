@@ -4,7 +4,7 @@ import { ArrowRight, Category } from "iconsax-react";
 
 import imgHero from "../../assets/images/photo-hero-ensemble.png"
 
-import { Link } from "react-router";
+import { whatsappUrl } from "../../config/contact";
 import { usePreferences } from "../../hooks/usePreferences";
 
 export default function HeroSection() {
@@ -34,13 +34,15 @@ export default function HeroSection() {
           {/* BUTTONS */}
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
 
-            <Link
-              to="/shop"
+            <a
+              href={whatsappUrl(t.ui.helloMessage)}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:opacity-90 sm:w-auto"
             >
-              {t.hero.shop}
+              {t.hero.order}
               <ArrowRight size={18} color="currentColor" />
-            </Link>
+            </a>
 
             <a
               href="#cat"

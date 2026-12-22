@@ -11,9 +11,8 @@ export default function Nav({ onNavigate }: NavProps) {
   const navList = [
     { nav: t.nav.home, path: "/#hero" },
     { nav: t.nav.categories, path: "/#cat" },
-    { nav: t.nav.shop, path: "/shop" },
-    { nav: t.nav.about, path: "/about" },
-    { nav: t.nav.contact, path: "/contact" },
+    { nav: t.nav.about, path: "/#abo" },
+    { nav: t.nav.contact, path: "/#cont" },
   ];
 
   return (

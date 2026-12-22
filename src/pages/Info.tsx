@@ -1,4 +1,3 @@
-import { whatsappUrl } from "../config/contact";
 import { usePreferences } from "../hooks/usePreferences";
 import type { Translation } from "../i18n/translations";
 
@@ -19,12 +18,6 @@ export default function InfoPage({ page }: { page: keyof Translation["pages"] })
           </article>
         ))}
       </div>
-
-      {page === "contact" && (
-        <a href={whatsappUrl(t.ui.helloMessage)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white hover:opacity-90">
-          {t.ui.whatsapp}
-        </a>
-      )}
     </section>
   );
 }

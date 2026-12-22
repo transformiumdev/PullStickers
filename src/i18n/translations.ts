@@ -1,5 +1,5 @@
 const fr = {
-  nav: { home: "Accueil", categories: "Catégories", shop: "Boutique", about: "À propos", contact: "Contact" },
+  nav: { home: "Accueil", categories: "Catégories", about: "À propos", contact: "Contact" },
   ui: {
     menu: "Ouvrir ou fermer le menu", appearance: "Apparence", language: "Langue",
     light: "Thème clair", dark: "Thème sombre", system: "Thème du système",
@@ -10,7 +10,7 @@ const fr = {
   hero: {
     title: "Rendez votre monde", highlight: "plus personnel.",
     text: "Des stickers uniques inspirés de la technologie, de la créativité et du quotidien. Donnez de la personnalité à vos objets préférés.",
-    shop: "Découvrir la boutique", categories: "Explorer les catégories",
+    order: "Commander sur WhatsApp", categories: "Explorer les catégories",
     imageAlt: "Stickers PullStickers sur un ordinateur, un smartphone et des accessoires",
   },
   collections: {
@@ -21,7 +21,6 @@ const fr = {
       "Personnalisez votre ordinateur, votre carnet, votre téléphone, votre gourde ou votre espace de travail.",
       "Parcourez nos collections et trouvez les stickers qui représentent votre monde.",
     ],
-    cta: "Voir tous les stickers",
   },
   categories: {
     development: { name: "Développement", description: "Pour les développeurs et les amoureux du code." },
@@ -29,15 +28,19 @@ const fr = {
     electronics: { name: "Électronique", description: "Pour les passionnés d'électronique et de matériel." },
     creativity: { name: "Créativité", description: "Exprimez votre personnalité créative." },
   },
-  shop: { title: "Boutique", text: "Choisissez une catégorie et commandez sur WhatsApp.", all: "Toutes" },
   footer: { tagline: "Votre passion. Votre style. Vos stickers.", help: "Aide", legal: "Informations légales" },
+  about: {
+    title: "À propos de PullStickers",
+    intro: "PullStickers propose des stickers inspirés de la programmation, de l'informatique, de l'électronique et de la culture numérique.",
+    points: [
+      ["Notre univers", "Le code, la tech, l'électronique et la créativité, à coller sur vos objets du quotidien."],
+      ["Imprimés à la commande", "Nos stickers physiques sont produits quand vous les commandez."],
+      ["Depuis la RDC", "La République démocratique du Congo est notre premier marché."],
+    ],
+  },
+  contact: { title: "Contact", intro: "Une question ou une commande ? Écrivez-nous sur WhatsApp." },
   notFound: { title: "Page introuvable", text: "Cette adresse ne correspond à aucune page.", back: "Revenir à l'accueil" },
   pages: {
-    about: { title: "À propos de PullStickers", intro: "PullStickers propose des stickers inspirés de la programmation, de l'informatique, de l'électronique et de la culture numérique.", sections: [
-      ["Ce que nous faisons", "Nos stickers physiques sont imprimés à la commande. Des designs numériques sont aussi prévus."],
-      ["Où nous sommes", "Nous démarrons en République démocratique du Congo. La devise principale est le franc congolais (CDF)."],
-    ] },
-    contact: { title: "Contact", intro: "Une question ou une commande ? Écrivez-nous sur WhatsApp.", sections: [["WhatsApp", "+243 849 676 676"]] },
     faq: { title: "Questions fréquentes", intro: "L'essentiel sur les commandes.", sections: [
       ["Comment commander ?", "Appuyez sur « Commander » sur une catégorie. WhatsApp s'ouvre avec un message prérempli."],
       ["Quels sont les prix et les délais ?", "Ils vous sont confirmés sur WhatsApp avant toute commande."],
@@ -62,7 +65,7 @@ const fr = {
 export type Translation = typeof fr;
 
 const en: Translation = {
-  nav: { home: "Home", categories: "Categories", shop: "Shop", about: "About", contact: "Contact" },
+  nav: { home: "Home", categories: "Categories", about: "About", contact: "Contact" },
   ui: {
     menu: "Open or close the menu", appearance: "Appearance", language: "Language",
     light: "Light theme", dark: "Dark theme", system: "System theme",
@@ -73,7 +76,7 @@ const en: Translation = {
   hero: {
     title: "Make your world", highlight: "more personal.",
     text: "Discover unique stickers inspired by technology, creativity and everyday life. Give your favorite objects a personality.",
-    shop: "Visit the shop", categories: "Explore categories",
+    order: "Order on WhatsApp", categories: "Explore categories",
     imageAlt: "PullStickers stickers on a laptop, a smartphone and accessories",
   },
   collections: {
@@ -84,7 +87,6 @@ const en: Translation = {
       "Personalize your laptop, notebook, phone, water bottle or workspace.",
       "Explore our collections and find the stickers that represent your world.",
     ],
-    cta: "Explore all stickers",
   },
   categories: {
     development: { name: "Development", description: "For developers and code lovers." },
@@ -92,15 +94,19 @@ const en: Translation = {
     electronics: { name: "Electronics", description: "For electronics and hardware enthusiasts." },
     creativity: { name: "Creativity", description: "Express your creative personality." },
   },
-  shop: { title: "Shop", text: "Pick a category and order on WhatsApp.", all: "All" },
   footer: { tagline: "Your passion. Your style. Your stickers.", help: "Help", legal: "Legal" },
+  about: {
+    title: "About PullStickers",
+    intro: "PullStickers offers stickers inspired by programming, computing, electronics and digital culture.",
+    points: [
+      ["Our universe", "Code, tech, electronics and creativity, ready to stick on your everyday objects."],
+      ["Printed to order", "Our physical stickers are produced when you order them."],
+      ["From the DRC", "The Democratic Republic of the Congo is our first market."],
+    ],
+  },
+  contact: { title: "Contact", intro: "A question or an order? Message us on WhatsApp." },
   notFound: { title: "Page not found", text: "This address doesn't match any page.", back: "Back to home" },
   pages: {
-    about: { title: "About PullStickers", intro: "PullStickers offers stickers inspired by programming, computing, electronics and digital culture.", sections: [
-      ["What we do", "Our physical stickers are printed to order. Digital designs are also planned."],
-      ["Where we are", "We are starting in the Democratic Republic of the Congo. The main currency is the Congolese franc (CDF)."],
-    ] },
-    contact: { title: "Contact", intro: "A question or an order? Message us on WhatsApp.", sections: [["WhatsApp", "+243 849 676 676"]] },
     faq: { title: "Frequently asked questions", intro: "The essentials about ordering.", sections: [
       ["How do I order?", "Tap “Order” on a category. WhatsApp opens with a ready-made message."],
       ["What are the prices and lead times?", "They are confirmed on WhatsApp before any order."],

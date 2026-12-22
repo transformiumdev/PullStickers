@@ -1,7 +1,3 @@
-
-import { Link } from "react-router";
-import { ArrowRight } from "iconsax-react";
-
 import { usePreferences } from "../../hooks/usePreferences";
 import CategoryGrid from "../shared/CategoryGrid";
 
@@ -31,14 +27,6 @@ export default function Categories() {
               {text}
             </p>
           ))}
-
-          <Link
-            to="/shop"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:opacity-90"
-          >
-            {t.collections.cta}
-            <ArrowRight size={17} color="currentColor" />
-          </Link>
 
         </div>
 

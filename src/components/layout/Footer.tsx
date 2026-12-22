@@ -8,7 +8,7 @@ const linkClass = "text-[var(--text-sec)] transition-colors hover:text-[var(--ac
 export default function Footer() {
   const { t } = usePreferences();
   const groups = [
-    { title: t.footer.help, links: [["/faq", t.pages.faq.title], ["/delivery", t.pages.delivery.title], ["/contact", t.nav.contact]] },
+    { title: t.footer.help, links: [["/faq", t.pages.faq.title], ["/delivery", t.pages.delivery.title], ["/#cont", t.nav.contact]] },
     { title: t.footer.legal, links: [["/terms", t.pages.terms.title], ["/privacy", t.pages.privacy.title]] },
   ];
 
