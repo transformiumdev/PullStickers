@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+
+@custom-variant darrk (&:where(.dark,.dark *));
+
+
+/*
+:root{
+  color-scheme: light ;
+
+
+  --bg : #ffffff;
+  --surf : #f3f4f6;
+  --card :#ffffff;
+  --text : #171717;
+  --text-sec : #737373;
+  --border : #e5e7eb;
+  --accent : #a3e635;
+}
+ 
+.dark{
+
+color-scheme: dark ;
+
+  --bg : #171717;
+  --surf : #202020;
+  --card :#242424;
+  --text : #ffffff;
+  --text-sec : #a3a3a3;
+  --border : #333333;
+  --accent : #a3e635;
+
+}
+*/
+:root {
+  color-scheme: light;
+
+  --bg: #ffffff;
+  --surf: #f3f1f8;
+  --card: #ffffff;
+  --text: #171717;
+  --text-sec: #737373;
+  --border: #e5e0ed;
+
+  /* Accent colors */
+  --accent: #8B5CF6;
+  --accent-secondary: #06B6D4;
+
+  /* Gradient */
+  --gradient: linear-gradient(
+    135deg,
+    var(--accent) 0%,
+    var(--accent-secondary) 100%
+  );
+}
+
+.dark {
+  color-scheme: dark;
+
+  --bg: #171717;
+  --surf: #202020;
+  --card: #242424;
+  --text: #ffffff;
+  --text-sec: #a3a3a3;
+  --border: #393342;
+
+  /* Accent colors */
+  --accent: #A78BFA;
+  --accent-secondary: #22D3EE;
+
+  /* Gradient */
+  --gradient: linear-gradient(
+    135deg,
+    var(--accent) 0%,
+    var(--accent-secondary) 100%
+  );
+}.font-display {
+    font-family: "Bowlby One SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
