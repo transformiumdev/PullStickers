@@ -65,25 +65,21 @@ Customers will be able to discover collections, explore sticker designs and purc
 ```text
 pullstickers/
 ├── public/
-│   └── images/
 ├── src/
-│   ├── assets/
-│   │   └── logos/
-│   ├── components/
-│   │   ├── layout/
-│   │   └── shared/
+│   ├── assets/        images et logo
+│   ├── components/    layout, sections, shared, ui
+│   ├── config/        contact WhatsApp
+│   ├── context/       préférences (thème, langue)
 │   ├── data/
 │   ├── hooks/
-│   ├── i18n/
+│   ├── i18n/          textes FR et EN
 │   ├── pages/
 │   ├── routes/
-│   ├── types/
 │   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css
+│   ├── index.css
+│   └── main.tsx
 ├── index.html
-├── package.json
-├── tsconfig.json
+├── vercel.json
 └── vite.config.ts
 ```
 

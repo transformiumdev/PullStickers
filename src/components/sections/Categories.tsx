@@ -2,9 +2,12 @@
 import { Link } from "react-router";
 import { ArrowRight } from "iconsax-react";
 
+import { usePreferences } from "../../hooks/usePreferences";
 import CategoryGrid from "../shared/CategoryGrid";
 
 export default function Categories() {
+  const { t } = usePreferences();
+
   return (
     <section
       id="cat"
@@ -16,41 +19,24 @@ export default function Categories() {
         <div className="max-w-xl">
 
           <span className="inline-flex rounded-full border border-[var(--border)] bg-[var(--surf)] px-4 py-2 text-xs font-semibold text-[var(--accent)]">
-            Explore our collections
+            {t.collections.badge}
           </span>
 
           <h2 className="mt-4 text-3xl font-semibold leading-tight text-[var(--text)] sm:text-4xl lg:text-[2.7rem]">
-            Discover our sticker collections
+            {t.collections.title}
           </h2>
 
-          <p className="mt-4 text-sm leading-6 text-[var(--text-sec)]">
-            Discover a world of stickers inspired by technology,
-            programming, electronics and creativity. Each collection
-            has its own identity and style.
-          </p>
-
-          <p className="mt-3 text-sm leading-6 text-[var(--text-sec)]">
-            Whether you're a developer, a technology enthusiast,
-            an electronics lover or a creative mind, you'll find
-            designs that reflect your interests and passions.
-          </p>
-
-          <p className="mt-3 text-sm leading-6 text-[var(--text-sec)]">
-            Personalize your laptop, notebook, phone, water bottle
-            or workspace. Express yourself through designs that
-            turn everyday objects into something unique.
-          </p>
-
-          <p className="mt-3 text-sm leading-6 text-[var(--text-sec)]">
-            Explore our collections, discover new designs and
-            find the stickers that represent your world.
-          </p>
+          {t.collections.paragraphs.map((text, index) => (
+            <p key={text} className={`${index === 0 ? "mt-4" : "mt-3"} text-sm leading-6 text-[var(--text-sec)]`}>
+              {text}
+            </p>
+          ))}
 
           <Link
             to="/shop"
             className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:opacity-90"
           >
-            Explore all stickers
+            {t.collections.cta}
             <ArrowRight size={17} color="currentColor" />
           </Link>
 

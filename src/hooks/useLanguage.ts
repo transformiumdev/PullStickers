@@ -1,15 +1,21 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export type Language = "fr" | "en";
 
-export function useLanguage() {
-  const [language] = useState<Language>(() => {
-    const browserLanguage = navigator.language
-      .toLowerCase()
-      .split("-")[0];
+const STORAGE_KEY = "pullstickers-language";
 
-    return browserLanguage === "en" ? "en" : "fr";
+export function useLanguageState() {
+  const [language, setLanguage] = useState<Language>(() => {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved === "fr" || saved === "en") return saved;
+
+    return navigator.language.toLowerCase().startsWith("en") ? "en" : "fr";
   });
 
-  return { language };
+  useEffect(() => {
+    document.documentElement.lang = language;
+    localStorage.setItem(STORAGE_KEY, language);
+  }, [language]);
+
+  return { language, setLanguage };
 }

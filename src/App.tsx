@@ -1,20 +1,12 @@
-
+import PreferencesProvider from "./context/PreferencesProvider";
 import AppRoutes from "./routes/AppRoutes";
 
-
-
-
 function App() {
-
-
   return (
-   <>
-   
-     <AppRoutes/>
-    
-   </>
-   
-   )
+    <PreferencesProvider>
+      <AppRoutes />
+    </PreferencesProvider>
+  );
 }
 
-export default App
+export default App;

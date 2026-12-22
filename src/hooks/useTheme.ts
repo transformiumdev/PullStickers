@@ -7,7 +7,7 @@ export type Theme = "light" | "dark" | "system";
 const STORAGE_KEY = "pullstickers-theme";
 
 
-export function  useTheme() {
+export function useThemeState() {
 
     const [theme , setTheme] = useState<Theme>(() =>{
         const saved = localStorage.getItem(STORAGE_KEY);
