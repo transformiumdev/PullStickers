@@ -1,5 +1,5 @@
 
-import AppRoutes from "./routers/AppRoutes";
+import AppRoutes from "./routes/AppRoutes";
 
 
 

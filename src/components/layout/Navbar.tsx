@@ -2,10 +2,10 @@ import { useState } from "react";
 import { HambergerMenu, CloseCircle } from "iconsax-react";
 
 import Logo from "../ui/Logo";
-import Nav from "../ui/Nav";
+import Nav from "./Nav";
 import ThemeSelector from "../ui/ThemeSelector";
 
-export default function NavBarre() {
+export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (

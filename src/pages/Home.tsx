@@ -1,12 +1,12 @@
-import NavBarre from "../components/layouts/NavBarre";
-import Categories from "../components/sections/Category";
+import Navbar from "../components/layout/Navbar";
+import Categories from "../components/sections/Categories";
 import HeroSection from "../components/sections/Hero";
 
 export default function HomePage(){
     return(
         <>
         
-          <NavBarre/>
+          <Navbar/>
         
     <main>
       <HeroSection/>
